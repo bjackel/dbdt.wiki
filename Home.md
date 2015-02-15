@@ -7,6 +7,10 @@
 ## To Do 
 Everything
 
+![](http://dbdt.s3-website-us-west-2.amazonaws.com/img/canada-magnetometer-map.png)
+<img href="http://dbdt.s3-website-us-west-2.amazonaws.com/img/canada-magnetometer-map.png">
+
+
 ## Data sources
 
 ### UCLA

@@ -1,4 +1,5 @@
 # Data 
+This project is completely dependent on the public availability of high quality data sets.  Fortunately, there is a long history of open access to geospace observations.  A partial list of sources for magnetic field data is provided below.  
 
 
 ## Canadian data providers
@@ -15,8 +16,14 @@ Combining these data sets would provide an opportunity to study geomagnetic vari
 <tr><th>Carisma-Ng</th> <td> 4 NGen </td> <td>8 induction coil</td> <td> 1 Hz</td> <td> 100 Hz</th></tr>
 </table>
 
-### AUTUMN-X
+### AUTUMN & AUTUMN-X
+http://autumn.athabascau.ca/
+
 ### Carisma
+http://www.carisma.ca/
+http://data.carisma.ca/FGM/CDF8Hz/2015/02/13/
+http://data.carisma.ca/ICM/CDF20Hz/2015/02/13/
+
 ### Polaris
 Archived Polaris magnetic data is available from this website:  http://${POLARISNET}/mt/.  Data is in IAGA format.
 
@@ -24,6 +31,150 @@ Archived Polaris magnetic data is available from this website:  http://${POLARIS
 ### NRCan
 
 http://www.geomag.nrcan.gc.ca/obs/default-eng.php
+
+
+<table class="span-6">
+	<tr valign="bottom">
+		<th id='nobs' scope='col'>Observatory name</th>
+		<th id='code' scope='col'>IAGA code</th>
+		<th id='orien' scope='col'>Orientation</th>
+		<th id='lat' scope='col'>Latitude<br />(&deg;N)</th>
+		<th id='lon' scope='col'>Longitude<br />(&deg;E)</th>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/ale-eng.php">Alert</a></td>
+		<td headers='code'>ALE</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">82.497 &deg; N</td>
+		<td headers='lon' class="nowrap">297.647 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/blc-eng.php">Baker Lake</a></td>
+		<td headers='code'>BLC</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">64.318 &deg; N</td>
+		<td headers='lon' class="nowrap">263.988 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/brd-eng.php">Brandon</a></td>
+		<td headers='code'>BRD</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">49.870 &deg; N</td>
+		<td headers='lon' class="nowrap">260.026 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/cbb-eng.php">Cambridge Bay</a></td>
+		<td headers='code'>CBB</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">69.123 &deg; N</td>
+		<td headers='lon' class="nowrap">254.969 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/eua-eng.php">Eureka</a></td>
+		<td headers='code'>EUA</td>
+		<td headers='orien'>XYZ</td>
+		<td headers='lat' class="nowrap">80.000 &deg; N</td>
+		<td headers='lon' class="nowrap">274.100 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/fcc-eng.php">Fort Churchill</a></td>
+		<td headers='code'>FCC</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">58.759 &deg; N</td>
+		<td headers='lon' class="nowrap">265.912 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/gln-eng.php">Glenlea</a><br />(closed)</td>
+		<td headers='code'>GLN</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">49.645 &deg; N</td>
+		<td headers='lon' class="nowrap">262.880 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/gwc-eng.php">Great Whale River</a><br />(closed)</td>
+		<td headers='code'>GWC</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">55.300 &deg; N</td>
+		<td headers='lon' class="nowrap">282.250 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/iqa-eng.php">Iqaluit</a></td>
+		<td headers='code'>IQA</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">63.753 &deg; N</td>
+		<td headers='lon' class="nowrap">291.482 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/mbc-eng.php">Mould Bay</a><br />(closed)</td>
+		<td headers='code'>MBC</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">76.315 &deg; N</td>
+		<td headers='lon' class="nowrap">240.638 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/mea-eng.php">Meanook</a></td>
+		<td headers='code'>MEA</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">54.616 &deg; N</td>
+		<td headers='lon' class="nowrap">246.653 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/ott-eng.php">Ottawa</a></td>
+		<td headers='code'>OTT</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">45.403 &deg; N</td>
+		<td headers='lon' class="nowrap">284.448 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/pbq-eng.php">Poste de-la-Baleine</a><br />(closed)</td>
+		<td headers='code'>PBQ</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">55.277 &deg; N</td>
+		<td headers='lon' class="nowrap">282.255 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/res-eng.php">Resolute</a></td>
+		<td headers='code'>RES</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">74.690 &deg; N</td>
+		<td headers='lon' class="nowrap">265.105 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/stj-eng.php">St. John's</a></td>
+		<td headers='code'>STJ</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">47.595 &deg; N</td>
+		<td headers='lon' class="nowrap">307.323 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/snk-eng.php">Sanikiluaq</a></td>
+		<td headers='code'>SNK</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">56.500 &deg; N</td>
+		<td headers='lon' class="nowrap">280.800 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/vic-eng.php">Victoria</a></td>
+		<td headers='code'>VIC</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">48.520 &deg; N</td>
+		<td headers='lon' class="nowrap">236.580 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/whs-eng.php">Whiteshell</a><br />(closed)</td>
+		<td headers='code'>WHS</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">49.80 &deg; N</td>
+		<td headers='lon' class="nowrap">264.750 &deg; E</td>
+	</tr>
+	<tr valign="top">
+		<td headers='nobs'><a href="/obs/ykc-eng.php">Yellowknife</a></td>
+		<td headers='code'>YKC</td>
+		<td headers='orien'>XYZF</td>
+		<td headers='lat' class="nowrap">62.480 &deg; N</td>
+		<td headers='lon' class="nowrap">245.518 &deg; E</td>
+	</tr>
+</table>
 
 
 ## Other projects
@@ -34,7 +185,7 @@ http://magnet.gi.alaska.edu/access_data_back.html
 
 ### Greenland magnetometer
 http://www.space.dtu.dk/English/Research/Scientific_data_and_models/Magnetic_Ground_Stations.aspx
-
+<pre>
 List of magnetic ground stations  
 -----------------------------------------------------------------------------------------------------
                                                geodetic      Quasi-Dipole      Data      Operation 
@@ -78,6 +229,7 @@ Rømø                                  ROE   55.17    8.55    51.45  86.37     
 South Atlantic (DTU)
 Tristan de Cunha +                    TDC  -37.10  347.69   -40.57  49.11     online     10/09
 -----------------------------------------------------------------------------------------------------
+</pre>
 
 ### UCLA
 http://www-ssc.igpp.ucla.edu/uclamag/
@@ -88,4 +240,3 @@ http://www-ssc.igpp.ucla.edu/uclamag/themis_center/#
 Through form or by request: http://space.augsburg.edu/index.html
 
 ### Intermagnet
-

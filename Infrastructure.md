@@ -1,9 +1,9 @@
 # Infrastructure
 Several different tools are required in order to achieve the project objectives
-+project page: 
-+source revision control software to enable distributed access and development
-+issue tracking
-+data storage
++ project page: 
++ source revision control software to enable distributed access and development
++ issue tracking
++ data storage
 
 ## Project web page
 The stable URL should be www.dbdt.org, which is currently an alias (CNAME) for bjackel.github.io/dbdt, but this may be subject to change.
@@ -32,5 +32,9 @@ but presumably there is some upper limmit.  For larger data files we have create
 with CNAME alias
 
  data.dbdt.org
+
+presently broken, need to identify why, until then use 
+
+ http://dbdt.s3-website-us-west-2.amazonaws.com/
 
 Note: dBdt relies entirely on data provided by other researchers.  These primary data should be obtained directly from the data providers.

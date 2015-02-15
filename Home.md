@@ -1,3 +1,5 @@
+Public web page: www.dbdt.org
+
 # CGV: Canadian Geomagnetic Variability
 
 <emph> This project is supported through the Geospace Observatory (GO) Canada initiative of the Canadian Space Agency </emp>
@@ -18,25 +20,3 @@ although progress is being made with a combination of theory, computer models, a
 
 Recent advances in directional drilling have revolutionized oil and gas production, but these new technologies can be adversely affected by deviations in the direction of B. Variations in the magnetic field with time (dB/dt) also generate inductive electric fields which can drive ground induced currents (GIC). These currents can increase corrosion in pipelines and cause damage to power transmission systems. All of these phenomena depend on the same physical quantity: vector magnetic field. Consequently, understanding spatial and temporal variation of the magnetic field is essential for predicting and mitigating space weather effects at the Earth's surface.
 
-## Data sources
-
-### UCLA
-http://www-ssc.igpp.ucla.edu/uclamag/
-http://www-ssc.igpp.ucla.edu/uclamag/themis_center/#
-http://www-ssc.igpp.ucla.edu/gem/geomag/
-
-### AUTUMN-X
-
-### Polaris
-Archived Polaris magnetic data is available from this website:  http://${POLARISNET}/mt/.  Data is in IAGA format.
-
-### MACCS
-Through form or by request: http://space.augsburg.edu/index.html
-
-### CANOPUS
-
-### NRCan
-
-### Carisma
-
-### Intermagnet

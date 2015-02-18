@@ -12,6 +12,29 @@ Configuration notes: set up CNAME on registrar, add CNAME file to gh-pages
 
 TBD - dbdt.ca has also been purchased, should redirect to dbdt.org
 
+### Google Analytics
+Presumably GitHub will track repository and Wiki access, but what about the dbdt.org page?
+This seems like a good excuse to try Google Analytics.
+
+
+Tracking ID
+UA-59912605-1
+Website tracking
+
+This is the Universal Analytics tracking code for this property. To get all the benefits of Universal Analytics for this property, copy and paste this code into every web page that you want to track.
+
+    <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+      ga('create', 'UA-59912605-1', 'auto');
+      ga('send', 'pageview');
+ 
+    </script>
+
+
 ## Revision Control
 A GitHub repository bjackel.github.io/dbdt was set up in February 2015, may be subject to major changes up to April 2015.
 
